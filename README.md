@@ -1,4 +1,4 @@
-# Zombie Survival
+# RampageZ
 
 A first-person, wave-based zombie survival shooter written from scratch in **C# and MonoGame**.
 
